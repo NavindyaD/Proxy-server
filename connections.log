@@ -1,0 +1,13 @@
+2025-09-20T05:50:34.176Z - SUCCESS - Source: ::1, Destination: httpbin.org:80
+2025-09-20T05:51:57.492Z - SUCCESS - Source: ::1, Destination: httpbin.org:80
+2025-09-20T05:57:44.448Z - AUTH_FAILED - Source: ::1, Destination: AUTH_FAILED:0
+2025-09-20T05:57:55.343Z - FAILED - Source: ::1, Destination: 192.168.1.999:9999
+2025-09-20T06:03:24.410Z - SUCCESS - Source: ::1, Destination: ipinfo.io:443
+2025-09-20T06:06:57.422Z - SUCCESS - Source: ::1, Destination: ipinfo.io:443
+2025-09-20T06:15:39.896Z - SUCCESS - Source: ::1, Destination: httpbin.org:80
+2025-09-20T06:16:51.531Z - SUCCESS - Source: ::1, Destination: httpbin.org:80
+2025-09-20T06:17:18.097Z - SUCCESS - Source: ::1, Destination: ipinfo.io:443
+2025-09-20T06:17:39.524Z - AUTH_FAILED - Source: ::1, Destination: AUTH_FAILED:0
+2025-09-20T06:32:39.007Z - AUTH_FAILED - Source: ::1, Destination: AUTH_FAILED:0
+2025-09-20T06:32:54.102Z - SUCCESS - Source: ::1, Destination: ipinfo.io:443
+2025-09-20T06:33:10.753Z - SUCCESS - Source: ::1, Destination: httpbin.org:80

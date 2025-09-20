@@ -1,0 +1,16 @@
+{
+  "name": "socks5-proxy",
+  "version": "1.0.0",
+  "description": "A simple SOCKS5 proxy server with authentication",
+  "main": "proxy.js",
+  "scripts": {
+    "start": "node proxy.js",
+    "dev": "node proxy.js"
+  },
+  "keywords": ["socks5", "proxy", "server", "tcp", "tunneling"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

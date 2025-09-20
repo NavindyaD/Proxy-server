@@ -1,0 +1,7 @@
+{
+  "port": 1080,
+  "auth": {
+    "username": "proxyuser",
+    "password": "proxypass"
+  }
+}
